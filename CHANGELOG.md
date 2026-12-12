@@ -1,5 +1,29 @@
 # Changelog
 
+## v1.16.0 (2026/12/12)
+### ✨ Enhancements
+- [Add public client auth method](https://github.com/RogerSelwyn/MS365-Contacts/commit/b0c341b0f197c42613ff28bc233836260519de91) - @RogerSelwyn
+
+### 🧰 Maintenance
+- [Add connectivity method](https://github.com/RogerSelwyn/MS365-Contacts/commit/f72d0bdf0e11a7ca792dc6d01dad918bbbbb377d) - @RogerSelwyn
+- [Add further support for personal account checking](https://github.com/RogerSelwyn/MS365-Contacts/commit/3310756aca55e12fc3165be816457f2fe57f3b8c) - @RogerSelwyn
+
+### ⬆️ Dependencies
+- [update github/codeql-action action to v4.39.5 (#121)](https://github.com/RogerSelwyn/MS365-Contacts/commit/c9089ce96470532e3a36894474b5accd13c63183) - @renovate[bot]
+- [update astral-sh/setup-uv action to v10.4.1 (#122)](https://github.com/RogerSelwyn/MS365-Contacts/commit/d7f8a4289bea3a1783af2edd6319d78f453411ac) - @renovate[bot]
+- [update astral-sh/setup-uv action to v10.4.2 (#123)](https://github.com/RogerSelwyn/MS365-Contacts/commit/b2d5f47c2c9cb26efd2e538d84cad65137ec2425) - @renovate[bot]
+- [update github/codeql-action action to v4.39.6 (#124)](https://github.com/RogerSelwyn/MS365-Contacts/commit/5c92b54b814e507f9fd9f383f40ae6554b75088b) - @renovate[bot]
+- [update dependency ruff to v0.17.7 (#125)](https://github.com/RogerSelwyn/MS365-Contacts/commit/c1c538b519cf9964be9e809f479c985b67a3737a) - @renovate[bot]
+
+### 📚 Documentation
+- [Exclude install instructions from marketplace readme](https://github.com/RogerSelwyn/MS365-Contacts/commit/e7e113b05bcedcc65b1f2baaa9a537d93d526ae7) - @RogerSelwyn
+
+### 🔖 Release
+- [Release v1.16.0](https://github.com/RogerSelwyn/MS365-Contacts/commit/4af6c9ab3b832adaebf16b0f90d7e63e051f7b44) - @RogerSelwyn
+
+
+
+
 ## v1.15.0 (2026/11/21)
 ### ✨ Enhancements
 - [Add birthday to returned contacts](https://github.com/RogerSelwyn/MS365-Contacts/commit/49547638df9ecb62eb802679375e5b15d2408c05) - @RogerSelwyn
